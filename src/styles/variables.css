@@ -1,0 +1,48 @@
+:root {
+  /* Colors */
+  --color-primary-base: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-secondary-base: #8b5cf6;
+  --color-background-light: #ffffff;
+  --color-background-dark: #0f172a;
+  --color-text-light: #1e293b;
+  --color-text-dark: #f8fafc;
+  --color-success: #10b981;
+  --color-danger: #ef4444;
+  --color-warning: #f59e0b;
+
+  /* Spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+
+  /* Typography */
+  --font-family-base: 'Inter', -apple-system, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  
+  /* Borders */
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  --border-radius-xl: 16px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease-in-out;
+  --transition-normal: 300ms ease-in-out;
+}
+
+[data-theme='dark'] {
+  --color-background-main: var(--color-background-dark);
+  --color-text-main: var(--color-text-dark);
+}
+
+[data-theme='light'] {
+  --color-background-main: var(--color-background-light);
+  --color-text-main: var(--color-text-light);
+}
