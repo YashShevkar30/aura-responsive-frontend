@@ -1,0 +1,27 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-2) var(--spacing-4);
+  background-color: var(--color-primary-base);
+  color: #fff;
+  border: none;
+  border-radius: var(--border-radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.button:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.button--secondary {
+  background-color: transparent;
+  color: var(--color-primary-base);
+  border: 1px solid var(--color-primary-base);
+}
+
+.button--secondary:hover {
+  background-color: rgba(59, 130, 246, 0.1);
+}
